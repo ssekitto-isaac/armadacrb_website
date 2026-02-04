@@ -52,7 +52,7 @@ export default function MaintenancePage() {
             Are you an existing subscriber? Please click here to login.
           </p>
           <a
-            href="/login"
+            href="https://app.armadacrb.com/login.aspx"
             className="inline-flex items-center px-4 py-2 bg-primary text-white rounded-md shadow-sm hover:opacity-90"
             aria-label="Login for existing subscribers"
           >
