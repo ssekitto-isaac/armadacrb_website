@@ -32,10 +32,10 @@ export default function MaintenancePage() {
         {/* Maintenance Message */}
         <div className="space-y-4">
           <h1 className="text-4xl md:text-5xl font-bold text-foreground text-balance">
-            We'll be back soon
+            This site is undergoing scheduled maintenance
           </h1>
           <p className="text-lg md:text-xl text-muted-foreground text-balance">
-            Our site is undergoing scheduled maintenance to bring you improved features and better performance.
+            We want to bring you improved features and better performance.
           </p>
         </div>
 
@@ -46,13 +46,38 @@ export default function MaintenancePage() {
           <div className="w-3 h-3 bg-primary rounded-full animate-bounce" style={{ animationDelay: '0.3s' }}></div>
         </div>
 
+        {/* Subscriber Login Prompt */}
+        <div className="flex flex-col items-center gap-3">
+          <p className="text-lg md:text-xl text-muted-foreground text-balance">
+            Are you an existing subscriber? Please click here to login.
+          </p>
+          <a
+            href="/login"
+            className="inline-flex items-center px-4 py-2 bg-primary text-white rounded-md shadow-sm hover:opacity-90"
+            aria-label="Login for existing subscribers"
+          >
+            Member Login
+          </a>
+        </div>
+
         {/* Support Message */}
         <div className="mt-8 pt-8 border-t border-border">
-          <p className="text-sm text-muted-foreground mb-3">
-            Need to contact us? Send an email to support@armada.com
-          </p>
+          <div className="space-y-3 mb-4">
+            <p className="text-sm text-muted-foreground">
+              📍 29A, Lumumba Avenue, Kampala, Uganda
+            </p>
+            <p className="text-sm text-muted-foreground">
+              📞 Toll Free line 0800280180
+            </p>
+            <p className="text-sm text-muted-foreground">
+              📞 Office General line 0326301025
+            </p>
+            <p className="text-sm text-muted-foreground">
+              ✉️ info@armadacrb.com | data@armadacrb.com
+            </p>
+          </div>
           <p className="text-xs text-muted-foreground">
-            Thank you for your patience. We'll be back online soon.
+            Thank you for your patience. We'll be back soon.
           </p>
         </div>
       </div>
